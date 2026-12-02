@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.16.1",
+    "datum": "2026-12-02",
+    "notizen": [
+      "Neue Platte: Auf der Startseite heißen die Knöpfe jetzt „Als Kamerakarte hinzufügen“ und „Als Festplatte hinzufügen“",
+      "Kamerakarten: Der Knopf steht bei jeder Speicherkarte und jedem Stick, auch wenn noch kein Kamera-Ordner darauf ist"
+    ],
+    "notizen_en": [
+      "New drive: The buttons on the start page now read “Add as camera card” and “Add as drive”",
+      "Camera cards: The button appears for every memory card and USB stick, even without a camera folder on it"
+    ]
+  },
+  {
     "version": "0.16.0",
     "datum": "2026-11-23",
     "notizen": [
