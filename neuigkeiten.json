@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.17.0",
+    "datum": "2026-12-02",
+    "notizen": [
+      "Neuer Name: Die App heißt jetzt Diskumber. Deine Daten, deine Anmeldung und deine Platten bleiben, wie sie sind",
+      "Neue Adresse: Die Webseite liegt jetzt unter diskumber.kummelo.app"
+    ],
+    "notizen_en": [
+      "New name: The app is now called Diskumber. Your data, your sign-in and your drives stay as they are",
+      "New address: The website now lives at diskumber.kummelo.app"
+    ]
+  },
+  {
     "version": "0.16.1",
     "datum": "2026-12-02",
     "notizen": [
