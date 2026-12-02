@@ -1,17 +1,17 @@
 {
-  "version": "0.16.1",
+  "version": "0.17.0",
   "datum": "2026-12-02",
   "notizen": [
-    "Neue Platte: Auf der Startseite heißen die Knöpfe jetzt „Als Kamerakarte hinzufügen“ und „Als Festplatte hinzufügen“",
-    "Kamerakarten: Der Knopf steht bei jeder Speicherkarte und jedem Stick, auch wenn noch kein Kamera-Ordner darauf ist"
+    "Neuer Name: Die App heißt jetzt Diskumber. Deine Daten, deine Anmeldung und deine Platten bleiben, wie sie sind",
+    "Neue Adresse: Die Webseite liegt jetzt unter diskumber.kummelo.app"
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.16.1/Plattenwart-0.16.1-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.16.1/Plattenwart-0.16.1.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.17.0/Diskumber-0.17.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.17.0/Diskumber-0.17.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "f9dfbb93018e27f6699883fb0c50d638c6ffaab0450aa69dca6334410c0950fa",
-    "mac-x64": "e4bad6e418233e5cad8732db639f8117dfcd52820d23d38431266a0ff6e2eb05"
+    "mac-arm64": "7ae4a56cca0035787e824f265d16188e2205a1c3fbcb7b3ad48c6c3e48544afe",
+    "mac-x64": "3d093f0e37200bb6df685dd57ab9e53e5d2f166e8cb1296a80e31246bcf35bfa"
   }
 }
