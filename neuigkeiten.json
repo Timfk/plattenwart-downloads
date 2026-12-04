@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.18.0",
+    "datum": "2026-12-04",
+    "notizen": [
+      "Aufgeräumt: An jeder Stelle stehen höchstens drei Aktionen, alles Weitere liegt unter „Mehr“ oder ⋯",
+      "Kürzer: Knöpfe und Menüpunkte heißen jetzt mit ein bis zwei Wörtern",
+      "Platte, Projekt, Kunde und Ordner: Bearbeiten öffnet je Thema ein eigenes Blatt, die rechte Spalte zeigt nur noch die Angaben"
+    ],
+    "notizen_en": [
+      "Tidier: every place shows at most three actions, everything else is under “More” or ⋯",
+      "Shorter: buttons and menu items now use one or two words",
+      "Drive, project, client and folder: editing opens one sheet per topic, the right column only shows the details"
+    ]
+  },
+  {
     "version": "0.17.0",
     "datum": "2026-12-02",
     "notizen": [
