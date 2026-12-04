@@ -1,17 +1,18 @@
 {
-  "version": "0.17.0",
-  "datum": "2026-12-02",
+  "version": "0.18.0",
+  "datum": "2026-12-04",
   "notizen": [
-    "Neuer Name: Die App heißt jetzt Diskumber. Deine Daten, deine Anmeldung und deine Platten bleiben, wie sie sind",
-    "Neue Adresse: Die Webseite liegt jetzt unter diskumber.kummelo.app"
+    "Aufgeräumt: An jeder Stelle stehen höchstens drei Aktionen, alles Weitere liegt unter „Mehr“ oder ⋯",
+    "Kürzer: Knöpfe und Menüpunkte heißen jetzt mit ein bis zwei Wörtern",
+    "Platte, Projekt, Kunde und Ordner: Bearbeiten öffnet je Thema ein eigenes Blatt, die rechte Spalte zeigt nur noch die Angaben"
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.17.0/Diskumber-0.17.0-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.17.0/Diskumber-0.17.0.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.18.0/Diskumber-0.18.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.18.0/Diskumber-0.18.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "7ae4a56cca0035787e824f265d16188e2205a1c3fbcb7b3ad48c6c3e48544afe",
-    "mac-x64": "3d093f0e37200bb6df685dd57ab9e53e5d2f166e8cb1296a80e31246bcf35bfa"
+    "mac-arm64": "030ff29136ccf4cffc506a0cf8afba3c5b660ac0ffe0526a24b394ea9e6a651e",
+    "mac-x64": "b3ca6ab265e4872f38630ef5d51273529926adf4a030ddf17b75d1b32257616a"
   }
 }
