@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.18.1",
+    "datum": "2026-12-06",
+    "notizen": [
+      "Ruhiger im Hintergrund: Ist das Fenster verborgen oder minimiert, sieht die App seltener nach Laufwerken und nach Anfragen anderer Geräte",
+      "Aufgeräumt: unbenutzter Code und alte Gestaltungsregeln sind entfernt"
+    ],
+    "notizen_en": [
+      "Quieter in the background: when the window is hidden or minimised, the app checks for drives and for requests from other devices less often",
+      "Tidied up: unused code and old style rules are gone"
+    ]
+  },
+  {
     "version": "0.18.0",
     "datum": "2026-12-04",
     "notizen": [
