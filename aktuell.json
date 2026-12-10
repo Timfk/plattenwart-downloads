@@ -1,17 +1,21 @@
 {
-  "version": "0.18.1",
-  "datum": "2026-12-06",
+  "version": "0.19.0",
+  "datum": "2026-12-10",
   "notizen": [
-    "Ruhiger im Hintergrund: Ist das Fenster verborgen oder minimiert, sieht die App seltener nach Laufwerken und nach Anfragen anderer Geräte",
-    "Aufgeräumt: unbenutzter Code und alte Gestaltungsregeln sind entfernt"
+    "Platte oder Karte angesteckt: Ein Fenster fragt sofort, ob es eine Festplatte oder eine Kamerakarte ist",
+    "Kamerakarten: direkt ablegen, in ein neues oder ein bestehendes Projekt; auf der Karte wird nichts verändert",
+    "Von der Platte löschen: Dateien und Ordner auswählen und in den Papierkorb legen, mit Warnung, wenn es kein Backup gibt",
+    "Neue Einführung in fünf Schritten (jederzeit unter Hilfe ▸ Einführung erneut zeigen)",
+    "Archivierte Projekte: ein Symbol neben „Projekte“ blendet sie ein und aus",
+    "Ruhigere Oberfläche: Erklärungen und Zusatzangaben erscheinen erst beim Überfahren"
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.18.1/Diskumber-0.18.1-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.18.1/Diskumber-0.18.1.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.19.0/Diskumber-0.19.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.19.0/Diskumber-0.19.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "6ea9b29f6199ad3e87ce346baafab43039e9e0de976d0ce042d0c6c473128fc1",
-    "mac-x64": "81a9aef79b73d58569ef101892c9ec2cd5b6cb0f6a02d1b087f9c34de27d8dda"
+    "mac-arm64": "4d167ce762dc41cc76f2dc5cfcd2515b785db61a5fd25fdbb7830746adc21713",
+    "mac-x64": "aefe50356fc09dd46397502a1f1dc8b1e8356a5dc8442316382afc68479e0209"
   }
 }
