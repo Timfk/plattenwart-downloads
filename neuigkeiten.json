@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.19.0",
+    "datum": "2026-12-10",
+    "notizen": [
+      "Platte oder Karte angesteckt: Ein Fenster fragt sofort, ob es eine Festplatte oder eine Kamerakarte ist",
+      "Kamerakarten: direkt ablegen, in ein neues oder ein bestehendes Projekt; auf der Karte wird nichts verändert",
+      "Von der Platte löschen: Dateien und Ordner auswählen und in den Papierkorb legen, mit Warnung, wenn es kein Backup gibt",
+      "Neue Einführung in fünf Schritten (jederzeit unter Hilfe ▸ Einführung erneut zeigen)",
+      "Archivierte Projekte: ein Symbol neben „Projekte“ blendet sie ein und aus",
+      "Ruhigere Oberfläche: Erklärungen und Zusatzangaben erscheinen erst beim Überfahren"
+    ],
+    "notizen_en": [
+      "Plug in a drive or card: a window asks right away whether it is a hard drive or a camera card",
+      "Camera cards: store them directly in a new or an existing project; nothing on the card is changed",
+      "Delete from the drive: select files and folders and move them to the Trash, with a warning if there is no backup",
+      "New introduction in five steps (any time under Help ▸ Show introduction again)",
+      "Archived projects: a symbol next to “Projects” shows and hides them",
+      "Calmer interface: explanations and extra details appear only when you point at them"
+    ]
+  },
+  {
     "version": "0.18.1",
     "datum": "2026-12-06",
     "notizen": [
