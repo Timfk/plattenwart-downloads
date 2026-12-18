@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.20.0",
+    "datum": "2026-12-18",
+    "notizen": [
+      "Mehrere Dateien auswählen und kopieren, übergeben oder senden: Es werden jetzt immer alle ausgewählten übertragen, nicht nur eine",
+      "Wie im Finder: Rechtsklick oder Befehl auf eine ausgewählte Zeile wirkt auf die ganze Auswahl; ⌘- und Shift-Klick wählen richtig aus",
+      "Senden an einen anderen Mac: einzelne Dateien klappen wieder (Fehler „not a directory“ behoben); das Blatt zeigt genau, was gesendet wird",
+      "Ein veralteter Eintrag stoppt keine Übertragung mehr: Er wird ausgelassen und mit Namen genannt, der Rest wird übertragen",
+      "Fehlermeldungen in verständlichen Sätzen statt Systemtext",
+      "Wiederherstellungsschlüssel: erst kopieren oder als Datei sichern, dann mit einem Schieberegler bestätigen, dass er sicher gespeichert ist",
+      "Projektkarten: AI OS darf Projekte mit Diskumber teilen"
+    ],
+    "notizen_en": [
+      "Select several files and copy, hand over or send them: all selected files are now transferred, not just one",
+      "Like the Finder: a right-click or command on a selected row acts on the whole selection; ⌘- and Shift-click select correctly",
+      "Sending to another Mac: single files work again (\"not a directory\" error fixed); the sheet shows exactly what will be sent",
+      "An outdated entry no longer stops a transfer: it is skipped and named, everything else is transferred",
+      "Error messages in plain sentences instead of system text",
+      "Recovery key: copy it or save it as a file first, then confirm with a slider that it is stored safely",
+      "Project cards: AI OS can share projects with Diskumber"
+    ]
+  },
+  {
+    "version": "0.19.1",
+    "datum": "2026-12-14",
+    "notizen": [
+      "Projekte teilen: AI OS wird als weiteres Programm erkannt, das Projektkarten mitschreiben darf; sein Bereichsname bleibt in der Karte unverändert erhalten"
+    ],
+    "notizen_en": [
+      "Sharing projects: AI OS is now recognised as another app allowed to write project cards; its area name is kept unchanged in the card"
+    ]
+  },
+  {
     "version": "0.19.0",
     "datum": "2026-12-10",
     "notizen": [
