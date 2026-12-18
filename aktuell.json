@@ -1,21 +1,22 @@
 {
-  "version": "0.19.0",
-  "datum": "2026-12-10",
+  "version": "0.20.0",
+  "datum": "2026-12-18",
   "notizen": [
-    "Platte oder Karte angesteckt: Ein Fenster fragt sofort, ob es eine Festplatte oder eine Kamerakarte ist",
-    "Kamerakarten: direkt ablegen, in ein neues oder ein bestehendes Projekt; auf der Karte wird nichts verändert",
-    "Von der Platte löschen: Dateien und Ordner auswählen und in den Papierkorb legen, mit Warnung, wenn es kein Backup gibt",
-    "Neue Einführung in fünf Schritten (jederzeit unter Hilfe ▸ Einführung erneut zeigen)",
-    "Archivierte Projekte: ein Symbol neben „Projekte“ blendet sie ein und aus",
-    "Ruhigere Oberfläche: Erklärungen und Zusatzangaben erscheinen erst beim Überfahren"
+    "Mehrere Dateien auswählen und kopieren, übergeben oder senden: Es werden jetzt immer alle ausgewählten übertragen, nicht nur eine",
+    "Wie im Finder: Rechtsklick oder Befehl auf eine ausgewählte Zeile wirkt auf die ganze Auswahl; ⌘- und Shift-Klick wählen richtig aus",
+    "Senden an einen anderen Mac: einzelne Dateien klappen wieder (Fehler „not a directory“ behoben); das Blatt zeigt genau, was gesendet wird",
+    "Ein veralteter Eintrag stoppt keine Übertragung mehr: Er wird ausgelassen und mit Namen genannt, der Rest wird übertragen",
+    "Fehlermeldungen in verständlichen Sätzen statt Systemtext",
+    "Wiederherstellungsschlüssel: erst kopieren oder als Datei sichern, dann mit einem Schieberegler bestätigen, dass er sicher gespeichert ist",
+    "Projektkarten: AI OS darf Projekte mit Diskumber teilen"
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.19.0/Diskumber-0.19.0-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.19.0/Diskumber-0.19.0.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.20.0/Diskumber-0.20.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.20.0/Diskumber-0.20.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "4d167ce762dc41cc76f2dc5cfcd2515b785db61a5fd25fdbb7830746adc21713",
-    "mac-x64": "aefe50356fc09dd46397502a1f1dc8b1e8356a5dc8442316382afc68479e0209"
+    "mac-arm64": "95648e3180e21c91b218883c3151647eace5ccde4b39cbb111b11332bb546864",
+    "mac-x64": "5c2c0fd71b7a3a7ad15db0d6e25e7099e3230d79c9cf424be3056dda219ec952"
   }
 }
