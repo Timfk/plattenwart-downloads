@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.21.0",
+    "datum": "2026-12-22",
+    "notizen": [
+      "Dateien von einem anderen Mac holen: Hängt eine Platte bei jemandem im Team, Dateien auswählen und „Holen …“; die andere Person bestätigt mit einem Klick",
+      "Suche neu: alle Wörter in beliebiger Reihenfolge, Umlaute, Datum in jeder Schreibweise, Endungen (.mp4, typ:video), kleine Tippfehler",
+      "Suchtreffer zeigen, wo sie liegen (Platte › Ordner) und ob die Platte angeschlossen ist; Pfeiltasten und Enter springen hin, mit Haken direkt kopieren",
+      "Neues Aussehen der Bedienelemente: Haken, Schalter, Knöpfe, Menüs und Dialoge mit ruhigerer Bewegung",
+      "Sicherer: eine Verknüpfung im Pfad kann beim Senden nichts außerhalb der Platte mehr lesen"
+    ],
+    "notizen_en": [
+      "Get files from another Mac: if a drive is attached to a teammate's Mac, select files and click \"Fetch …\"; the other person confirms with one click",
+      "New search: all words in any order, umlauts, dates in any format, extensions (.mp4, type:video), small typos",
+      "Search results show where they are (drive › folder) and whether the drive is attached; arrow keys and Enter jump there, tick boxes to copy right away",
+      "New look for controls: checkboxes, switches, buttons, menus and dialogs with calmer motion",
+      "Safer: a shortcut inside a path can no longer read anything outside the drive when sending"
+    ]
+  },
+  {
     "version": "0.20.0",
     "datum": "2026-12-18",
     "notizen": [
