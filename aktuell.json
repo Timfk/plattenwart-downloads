@@ -1,22 +1,20 @@
 {
-  "version": "0.20.0",
-  "datum": "2026-12-18",
+  "version": "0.21.0",
+  "datum": "2026-12-22",
   "notizen": [
-    "Mehrere Dateien auswählen und kopieren, übergeben oder senden: Es werden jetzt immer alle ausgewählten übertragen, nicht nur eine",
-    "Wie im Finder: Rechtsklick oder Befehl auf eine ausgewählte Zeile wirkt auf die ganze Auswahl; ⌘- und Shift-Klick wählen richtig aus",
-    "Senden an einen anderen Mac: einzelne Dateien klappen wieder (Fehler „not a directory“ behoben); das Blatt zeigt genau, was gesendet wird",
-    "Ein veralteter Eintrag stoppt keine Übertragung mehr: Er wird ausgelassen und mit Namen genannt, der Rest wird übertragen",
-    "Fehlermeldungen in verständlichen Sätzen statt Systemtext",
-    "Wiederherstellungsschlüssel: erst kopieren oder als Datei sichern, dann mit einem Schieberegler bestätigen, dass er sicher gespeichert ist",
-    "Projektkarten: AI OS darf Projekte mit Diskumber teilen"
+    "Dateien von einem anderen Mac holen: Hängt eine Platte bei jemandem im Team, Dateien auswählen und „Holen …“; die andere Person bestätigt mit einem Klick",
+    "Suche neu: alle Wörter in beliebiger Reihenfolge, Umlaute, Datum in jeder Schreibweise, Endungen (.mp4, typ:video), kleine Tippfehler",
+    "Suchtreffer zeigen, wo sie liegen (Platte › Ordner) und ob die Platte angeschlossen ist; Pfeiltasten und Enter springen hin, mit Haken direkt kopieren",
+    "Neues Aussehen der Bedienelemente: Haken, Schalter, Knöpfe, Menüs und Dialoge mit ruhigerer Bewegung",
+    "Sicherer: eine Verknüpfung im Pfad kann beim Senden nichts außerhalb der Platte mehr lesen"
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.20.0/Diskumber-0.20.0-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.20.0/Diskumber-0.20.0.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.21.0/Diskumber-0.21.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.21.0/Diskumber-0.21.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "95648e3180e21c91b218883c3151647eace5ccde4b39cbb111b11332bb546864",
-    "mac-x64": "5c2c0fd71b7a3a7ad15db0d6e25e7099e3230d79c9cf424be3056dda219ec952"
+    "mac-arm64": "4d563ea6d1f57e4c2e7e2a273d8791928de7d86afa8877c83ff15ecfde696e1a",
+    "mac-x64": "2ba600437f0b6c471badbbcd2a0cd1316a5a1c623293f12c92399215f06aa33e"
   }
 }
