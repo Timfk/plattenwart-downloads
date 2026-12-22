@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.22.0",
+    "datum": "2026-12-22",
+    "notizen": [
+      "Übertragungen zeigen das Tempo live als Kurve, mit Restzeit und mitlaufenden Zahlen",
+      "Nach einer Übertragung: Durchschnitt, Spitze und Dauer auf einen Blick",
+      "Platten zeigen ihre Belegung als Ring: in Projekten, nicht zugeordnet, nicht erfasst, frei",
+      "Start zeigt den Sicherungsstand aller Projekte als Ring",
+      "Fehler in Eingabefeldern sind deutlicher, Meldungen und Update-Hinweis neu gestaltet"
+    ],
+    "notizen_en": [
+      "Transfers show their speed live as a curve, with time left and counting numbers",
+      "After a transfer: average, peak and duration at a glance",
+      "Drives show how they are used as a ring: in projects, unassigned, not scanned, free",
+      "Start shows the backup status of all projects as a ring",
+      "Clearer errors in input fields, redesigned messages and update notice"
+    ]
+  },
+  {
     "version": "0.21.0",
     "datum": "2026-12-22",
     "notizen": [
