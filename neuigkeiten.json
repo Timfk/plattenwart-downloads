@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.23.0",
+    "datum": "2026-12-31",
+    "notizen": [
+      "Konto löschen mit Wartezeit: „Löschung vormerken“ statt sofort löschen. Gelöscht werden kann frühestens nach 14 Tagen, bis dahin lässt sich die Löschung von jedem angemeldeten Gerät abbrechen.",
+      "Ist für dein Konto eine Löschung vorgemerkt, zeigt Diskumber das beim Öffnen mit Datum und „Abbrechen“.",
+      "Bilder werden erst entfernt, wenn die Vormerkung fällig ist."
+    ],
+    "notizen_en": [
+      "Deleting your account now has a waiting period: \"Schedule deletion\" instead of deleting right away. Deletion is possible after 14 days at the earliest; until then any signed-in device can cancel it.",
+      "If a deletion is scheduled for your account, Diskumber shows it on launch with the date and \"Cancel\".",
+      "Images are only removed once the scheduled deletion is due."
+    ]
+  },
+  {
     "version": "0.22.0",
     "datum": "2026-12-22",
     "notizen": [
