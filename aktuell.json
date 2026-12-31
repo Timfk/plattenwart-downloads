@@ -1,20 +1,18 @@
 {
-  "version": "0.22.0",
-  "datum": "2026-12-22",
+  "version": "0.23.0",
+  "datum": "2026-12-31",
   "notizen": [
-    "Übertragungen zeigen das Tempo live als Kurve, mit Restzeit und mitlaufenden Zahlen",
-    "Nach einer Übertragung: Durchschnitt, Spitze und Dauer auf einen Blick",
-    "Platten zeigen ihre Belegung als Ring: in Projekten, nicht zugeordnet, nicht erfasst, frei",
-    "Start zeigt den Sicherungsstand aller Projekte als Ring",
-    "Fehler in Eingabefeldern sind deutlicher, Meldungen und Update-Hinweis neu gestaltet"
+    "Konto löschen mit Wartezeit: „Löschung vormerken“ statt sofort löschen. Gelöscht werden kann frühestens nach 14 Tagen, bis dahin lässt sich die Löschung von jedem angemeldeten Gerät abbrechen.",
+    "Ist für dein Konto eine Löschung vorgemerkt, zeigt Diskumber das beim Öffnen mit Datum und „Abbrechen“.",
+    "Bilder werden erst entfernt, wenn die Vormerkung fällig ist."
   ],
   "pflicht": false,
   "downloads": {
-    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.22.0/Diskumber-0.22.0-arm64.dmg",
-    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.22.0/Diskumber-0.22.0.dmg"
+    "mac-arm64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.23.0/Diskumber-0.23.0-arm64.dmg",
+    "mac-x64": "https://github.com/Timfk/plattenwart-downloads/releases/download/v0.23.0/Diskumber-0.23.0.dmg"
   },
   "sha256": {
-    "mac-arm64": "76fad9084cd6dbc9704dfb975000ef77cb3bfe3fdc32cbb0f739f15c34d4ee76",
-    "mac-x64": "d53ffa4299c6bb359059d24bda5c16025906b8d0cdf6adb44b1a7bd4945092a3"
+    "mac-arm64": "db49f2cfdc5b421fc5dd3c7d601420ff3641a9c131776632f32c187d808bc480",
+    "mac-x64": "5e50fb49f0a2916f31cfc442980cb3f698744d59c2bc545aa1052685ee86f7c1"
   }
 }
